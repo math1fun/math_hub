@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>수학 개념 총정리 허브 | 상무고 유환수</title>
-<meta name="description" content="중1부터 확률과 통계까지, 인터랙티브 수학 개념 총정리 사이트 7종을 한눈에 접속하는 허브 페이지">
+<meta name="description" content="중1부터 미적분2까지, 인터랙티브 수학 개념 총정리 사이트 9종을 한눈에 접속하는 허브 페이지">
 <style>
 :root{
   --bg:#0b1020; --bg2:#141b3a; --card:rgba(255,255,255,.055); --card-hover:rgba(255,255,255,.09);
@@ -313,14 +313,6 @@ footer a{text-decoration:underline;text-underline-offset:3px}
       <div class="sec-head rv">
         <h2><span class="ico">📐</span>고등학교 수학 <small style="font-size:.8rem;font-weight:600;color:var(--muted)">(2022 개정)</small></h2>
       </div>
-      <div class="flow rv" aria-label="학습 순서">
-        <button class="node" type="button" data-grade="공통수학1" style="--nd:.15s">공통수학1</button><span class="arr" aria-hidden="true" style="--nd:.3s">→</span>
-        <button class="node" type="button" data-grade="공통수학2" style="--nd:.45s">공통수학2</button><span class="arr" aria-hidden="true" style="--nd:.6s">→</span>
-        <button class="node" type="button" data-grade="대수" style="--nd:.75s">대수</button><span class="arr" aria-hidden="true" style="--nd:.9s">→</span>
-        <button class="node" type="button" data-grade="미적분1" style="--nd:1.05s">미적분1</button><span class="arr" aria-hidden="true" style="--nd:1.2s">→</span>
-        <button class="node" type="button" data-grade="확률과 통계" style="--nd:1.35s">확률과 통계</button>
-        <span class="hint">단계를 누르면 해당 카드로 이동</span>
-      </div>
       <div class="grid" id="grid-high"></div>
     </section>
 
@@ -356,6 +348,13 @@ const SITES = [
     units:["수와 식","부등식과 연립방정식","일차함수와 그래프","도형의 성질","도형의 닮음","피타고라스의 정리","확률"]
   },
   {
+    level:"middle", grade:"중3", title:"중학교 3학년 수학",
+    desc:"7개 대단원 핵심 개념을 한눈에. 그림을 직접 움직이며 원리를 탐구합니다.",
+    url:"https://middlemath3.vercel.app/", blog:"https://blog.naver.com/math-fun/224515236704",
+    color:"#fb923c", meta:"7개 대단원 · 44개 개념",
+    units:["실수와 식의 계산","다항식의 곱셈과 인수분해","이차방정식","이차함수","삼각비","원의 성질","통계"]
+  },
+  {
     level:"high", grade:"공통수학1", title:"공통수학1",
     desc:"다항식의 계산부터 방정식·부등식, 경우의 수, 행렬까지 4개 대단원 39개 핵심 개념.",
     url:"https://highmath1.vercel.app/", blog:"https://blog.naver.com/math-fun/224454989672",
@@ -389,6 +388,13 @@ const SITES = [
     url:"https://highmath5.vercel.app/", blog:"https://blog.naver.com/math-fun/224455391604",
     color:"#fbbf24", meta:"5개 영역 · 35개 개념",
     units:["순열과 조합","확률의 뜻과 활용","조건부확률","확률분포","통계적 추정"]
+  },
+  {
+    level:"high", grade:"미적분2", title:"미적분2",
+    desc:"수열의 극한, 미분법, 적분법 27개 핵심 개념과 27개 체험 그림.",
+    url:"https://highmath6.vercel.app/", blog:"https://blog.naver.com/math-fun/224515242144",
+    color:"#f472b6", meta:"3개 대단원 · 27개 개념",
+    units:["수열의 극한","미분법","적분법"]
   }
 ];
 
